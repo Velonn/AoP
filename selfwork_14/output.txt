@@ -1,0 +1,1 @@
+Linked List: 5 -> 20 -> 40 -> None
