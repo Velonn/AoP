@@ -1,0 +1,3 @@
+{'binary': '0b101000', 'even': True, 'power_of_two': False, 'ones': 2, 'lowest_bit': 8}
+{'binary': '0b1000000', 'even': True, 'power_of_two': True, 'ones': 1, 'lowest_bit': 64}
+{'binary': '0b111', 'even': False, 'power_of_two': False, 'ones': 3, 'lowest_bit': 1}

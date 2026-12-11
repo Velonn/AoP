@@ -1,0 +1,3 @@
+0011 True False
+0001 False
+1001 True
