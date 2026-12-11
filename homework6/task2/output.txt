@@ -1,0 +1,3 @@
+Level True
+RaceCar True
+Python False

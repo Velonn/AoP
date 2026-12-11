@@ -1,0 +1,1 @@
+{'upper': 2, 'lower': 8, 'digits': 4, 'spaces': 2, 'other': 1}
